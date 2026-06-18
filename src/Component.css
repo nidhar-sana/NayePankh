@@ -1,0 +1,95 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  /* background-color: rgb(2, 54, 2); */
+  /* color: aliceblue; */
+  padding: 15px;
+}
+
+.hero {
+  background-image: url("/src/assets/image.png");
+  height: 400px;
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+
+.About-us {
+  /* background-color: aliceblue; */
+  /* color: black; */
+  padding: 24px;
+  margin: 16px 0;
+}
+.About-us h2 {
+  color: green;
+}
+
+.our-project {
+  background-image: url("/src/assets/images.png");
+  height: 650px;
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+
+.contact-us {
+  /* background-color: aliceblue; */
+  /* color: black; */
+  padding: 10px;
+}
+
+.contact-us h2 {
+  color: green;
+}
+
+.footer {
+  /* background-color: rgb(2, 54, 2); */
+  /* color: rgb(247, 244, 244); */
+  padding: 1px;
+}
+
+.footer i {
+  margin-right: 20px;
+}
+
+.footer p {
+  /* background-color:rgba(0, 0, 0, 0.5) */
+}
+
+/* .switch {
+  position: relative;
+  display: inline-block;
+  width: 52px;
+  height: 28px;
+}
+ 
+.switch input {
+  display: none;
+}
+ 
+.slider {
+  position: absolute;
+  inset: 0;
+  cursor: pointer;
+  background-color: #ccc;
+  border-radius: 28px;
+  transition: 0.3s ease;
+}
+ 
+.slider::before {
+  content: "";
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  left: 3px;
+  top: 3px;
+  background: white;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+ 
+input:checked + .slider {
+  background-color: #4f46e5;
+}
+ 
+input:checked + .slider::before {
+  transform: translateX(24px);
+} */
